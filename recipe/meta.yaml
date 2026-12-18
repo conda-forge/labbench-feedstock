@@ -1,13 +1,13 @@
 {% set name = "labbench" %}
-{% set version = "0.46.1" %}
+{% set version = "0.46.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/labbench-{{ version }}.tar.gz
-  sha256: fad03b71f63a707a55573f806a588daf26c0de840fdaa96ba6079b802487e57c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/labbench-{{ version }}.tar.gz
+  sha256: 3bfcdd43bd16b62fe91a576445676fa72f76b893f71cb1e2c0b1f6441a3ebaf2
 
 build:
   entry_points:
